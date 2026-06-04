@@ -35,6 +35,13 @@ Classify 102 different flower species using state-of-the-art computer vision arc
 - **Learning Rate Scheduling** — Warmup + Cosine Annealing
 - **Gradient Clipping** — Prevents exploding gradients
 
+## Evaluation & Visualisation
+
+- **Classification Report** — Precision, Recall, F1-score per class
+- **Normalized Confusion Matrix** — Per-class accuracy visualization
+- **t-SNE Feature Visualization** — 2D projection of learned embeddings
+- **GPU Metrics Logging** — Memory, utilization, power, temperature
+
 ## Dataset
 
 **Oxford 102 Flowers Dataset**
