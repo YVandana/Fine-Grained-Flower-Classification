@@ -1,0 +1,36 @@
+@"
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Dataset (auto-downloaded)
+data/
+mis/
+tensor-graphs/
+# Model checkpoints
+*.pth
+*.pt
+
+# TensorBoard logs
+runs/
+
+# Generated outputs
+visualisations/
+*.png
+*.jpg
+*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+"@ | Out-File -FilePath .gitignore -Encoding UTF8
